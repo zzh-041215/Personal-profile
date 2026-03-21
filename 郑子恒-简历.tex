@@ -1,0 +1,91 @@
+\documentclass[a4paper,10pt]{ctexart}
+\usepackage[left=1in, right=1in, top=1in, bottom=1in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\renewcommand{\baselinestretch}{0.9}
+
+\titleformat{\section}{\Large\bfseries}{}{0em}{}[\titlerule]
+%\usepackage{fontspec}
+%\usepackage{xeCJK} 
+%\setCJKmainfont{SimSun} 
+
+\begin{document}
+	
+	\pagestyle{empty}
+	
+	\begin{center}
+		{\LARGE \textbf{郑 子恒 (Henry)}}\\
+		\faMapMarker \ 上海, 中国 \quad | \quad \faPhone \ (+86) 186-21029319 \quad | \quad \faEnvelope \ \href{mailto:23307110079@m.fudan.edu.cn}{23307110079@m.fudan.edu.cn}
+	\end{center}
+	
+	\section*{教育背景}
+	\noindent\textbf{2023.09--} \hfill\textbf{复旦大学} \hfill\textbf{数据科学与大数据技术（本科在读）} 
+	\vspace{2pt} % 增加段落间距
+	
+	\noindent\textbf{GPA}: 3.78/4.00 \\
+	\textbf{奖学金}: 本科生三等奖(2023-2024) \\ 
+	\textbf{荣誉}: 社团优秀学生(2024)\\ 第十七届全国大学生数学竞赛非数A组二等奖(2025) \\
+	美国大学生数学建模比赛(MCM)Meritorious Winner奖(2025) \\ 中国大学生数学建模竞赛上海赛区二等奖(2025) \\
+	
+	\vspace{4pt}
+	\noindent\textbf{核心课程}: 
+	概率论原理\hspace{5pt}$\diamond$\hspace{5pt}% 增加课程分隔符
+	随机过程导论\hspace{5pt}$\diamond$\hspace{5pt}
+	统计学基础\hspace{5pt}$\diamond$\hspace{5pt}
+	数据结构\hspace{5pt}$\diamond$\hspace{5pt}
+	统计机器学习\hspace{5pt}$\diamond$\hspace{5pt}
+	数据库及其实现\hspace{5pt}$\diamond$\hspace{5pt}
+	统计计算\hspace{5pt}$\diamond$
+
+	\section*{项目经历}
+	\noindent\textbf{2025.01.24-2025.01.28} \hfill\textbf{2025年美国大学生数学建模竞赛(MCM)} \hfill\textbf{组员} \hfill\textbf{中国上海}\\
+	\begin{itemize}
+		\item 利用层次分析法，基于财政收入、环境影响、社会满意度、游客数量对朱诺市的可持续发展指数给出归一化评分。
+		\item 对朱诺市过去20年的总指数进行二次和三角函数拟合，获得了p=0.95的可信度；预测出后20年的最佳政策走向。
+		\item 修改评分的影响因素，将模型移植到了其他旅游城市中。拟合的相关系数达到R\^2=0.85。
+		\item 在比赛中获得了Meritorious Winner奖项，前10\%的成绩。
+	\end{itemize}
+
+	\noindent\textbf{2025.09.04-2025.09.07} \hfill\textbf{2025年中国大学生数学建模大赛} \hfill\textbf{组长} \hfill\textbf{中国上海}\\
+	\begin{itemize}
+		\item 对孕妇的BMI指标、孕期和Y染色体浓度进行了可视化分析；利用非线性关系和混合效应模型对数据做出了分析。
+		\item 采用两部迭代法分组优化男胎孕妇的BMI指标，并得出了对于每一个分类族的BMI区间和NIPT时点。
+		\item 利用K-means聚类对于孕妇的身高、体重、年龄等指标进行分类，对胎儿的Y染色体浓度达标时间做出横向分类。
+		\item 在比赛中获得了上海赛区二等奖的成绩。
+	\end{itemize}
+
+	\noindent\textbf{2026.01.15-2026.03.15} \hfill\textbf{AI Hackathon Tour复旦大学站} \hfill\textbf{组长} \hfill\textbf{中国上海} \\
+	\begin{itemize}
+		\item 参加AI Hackathon Tour的“数智生活与情感体验”赛道并创作“琴澜智绘”项目，实现用户输入音频和修改指令，调用Multi-Agent流处理midi，并最终个性化风格化生成瀑布流演奏视频的功能。
+		\item 基于多头CRNN架构，引入DDSP物理声学模型对钢琴音符包络显式建模，实现钢琴音频道MIDI的自动转录，实现踏板泛音分离、杂音深度过滤。
+		\item 完成了风格迁移的模型训练。利用条件话TransformerEncoder，并在输出层采用四头解耦预测结构，学习音乐家的音频演绎，旨在“用音乐家的风格弹出他未弹过的曲子”。
+		\item 实现了一个多重Agent系统。Glenn Agent拆解自然语言风格指令，动态编排MIDI转换工具；Prokofiev Agent管理多轮对话，并根据用户语言自动匹配符合情感体验的音频；Scriabin Agent则根据前两个Agent输入的情绪信息动态，配置可视化主题和粒子参数。
+		\item 在可视化层面，项目基于pygame实现粒子实时瀑布流渲染，将midi转化为VisualNote。
+		\item 项目入围复旦大学赛区Hackathon Tour复赛，收获一致好评。
+	\end{itemize}
+	
+	\section*{实习经历}
+	\noindent\textbf{2025.01.06-2025.01.17} \hfill\textbf{太平人寿保险有限公司} \hfill\textbf{精算部实习生} \hfill\textbf{中国上海} \\
+	\begin{itemize}
+		\item 协助精算师完成了寿险产品的定价和风险评估工作，使用R语言进行数据分析和建模。
+		\item 参与了公司年度风险管理报告的编写，整理和分析了大量的保险数据，提升了数据处理能力。
+		\item 学习了保险精算的基本原理和方法，对直保和再保产生了初步认识。
+	\end{itemize}
+	\noindent\textbf{2025.06-2025.07} \hfill\textbf{毕马威企业咨询（中国）有限公司} \hfill\textbf{Data GVN} \hfill\textbf{中国上海} \\
+	\begin{itemize}
+		\item 利用MySQL和python对重复的公司咨询信息完成数据清洗和整理，成功处理了数万条公司数据记录。完成了子公司、母公司的匹配和重复异常数据补全。
+		\item 协助完成撰写了公司的投标材料，深入调研客户公司的咨询服务能力。
+		\item 阅读多份法律文件，了解数据安全相关协议文件和数据隐私法条，撰写数据安全规范的交付文件。
+		\item 调查了大型保险公司高端产品占比和配套服务的匹配度，可视化了保险公司近年来的服务转型。
+	\end{itemize}
+
+	\noindent\textbf{2026.01.19-2026.02.13} \hfill\textbf{上海念觉私募基金管理有限公司} \hfill\textbf{市场部实习生} \hfill\textbf{中国上海} \\
+	\begin{itemize}
+		\item 协助精算师完成了寿险产品的定价和风险评估工作，使用R语言进行数据分析和建模。
+		\item 参与了公司年度风险管理报告的编写，整理和分析了大量的保险数据，提升了数据处理能力。
+		\item 学习了保险精算的基本原理和方法，对直保和再保产生了初步认识。
+	\end{itemize}
+\end{document}

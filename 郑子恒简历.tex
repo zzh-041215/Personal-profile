@@ -1,3 +1,4 @@
+% !TeX program = xelatex
 \documentclass[11pt]{article}
 
 \usepackage[a4paper,margin=0.75in]{geometry}
@@ -15,95 +16,87 @@
 \begin{document}
 
 \begin{center}
-{\LARGE \textbf{郑子恒}} \
+{\LARGE \textbf{郑子恒}} \\
 \vspace{4pt}
 上海，中国 \quad | \quad (+86) 186-21029319 \quad | \quad
-\href{mailto:[23307110079@m.fudan.edu.cn](mailto:23307110079@m.fudan.edu.cn)}{[23307110079@m.fudan.edu.cn](mailto:23307110079@m.fudan.edu.cn)} \
+\href{mailto:23307110079@m.fudan.edu.cn}{23307110079@m.fudan.edu.cn}\\
 \href{https://github.com/zzh-041215}{GitHub: zzh-041215}
 \end{center}
 
 \vspace{-6pt}
 
 \section*{教育背景}
-\textbf{复旦大学} \hfill 2023.09 -- 2027.07 \
-数据科学与大数据技术(本科) \
-GPA: 3.77/4.00 \
+\textbf{复旦大学} \hfill 2023.09 -- 2027.07 \\
+数据科学与大数据技术(本科) \\
+GPA: 3.77/4.00 \\
 \vspace{-6pt}
 \begin{itemize}
 \item 核心课程：统计机器学习、深度学习、数据库系统、随机过程、统计计算、数据结构
 \item 技术栈：Python(NumPy, Pandas, Scikit-learn, PyTorch)、SQL、R、C、LaTeX
+\item 项目经历可以在https://github.com/zzh-041215 中查看。
 \end{itemize}
 
 \section*{项目经历}
 
-\textbf{AI Hackathon Tour(项目负责人)} \hfill 2026.01 -- 2026.03 \
+\textbf{美国大学生数学建模竞赛 (MCM)}\hfill 组员 \hfill 2025.02 \\
 \vspace{-6pt}
 \begin{itemize}
-\item 设计多Agent系统架构(任务拆解 / 对话管理 / 生成控制)，实现自然语言驱动的音乐生成流程
-\item 基于多头CRNN + DDSP模型进行音频建模，将连续音频信号映射为MIDI序列，实现踏板泛音分离与噪声抑制
-\item 使用条件Transformer Encoder建模演奏风格分布，在输出层设计多头解耦预测结构(音高/力度/节奏)，实现风格迁移
-\item 构建端到端Pipeline(音频输入 → 特征提取 → 序列建模 → 可视化渲染)，完成系统级集成
-\item 在可视化层使用pygame实现实时粒子渲染，将MIDI事件映射为动态瀑布流效果
+    \item \textbf{动态状态空间建模与多维融合：} 构建涵盖经济、社会、基础设施等 4 维度的可持续评估框架；利用历史数据拟合多元非线性需求函数，并通过 AHP 与 0-1 归一化实现多源异构指标的无缝价值融合。
+    \item \textbf{长程时间演化与时序反馈仿真：} 建立带时间步长的\textbf{离散动态系统状态方程}，将当年旅游盈余按控制系数动态迁移为下一年基建与环保的可用预算；设计包含 4 个核心政策乘数的离散组合，使用网格搜索穷举仿真 81 种剧本，锁定 10 年期综合得分最大化的帕累托最优政策路径。
+    \item \textbf{数值解稳健性验证：} 针对多轮迭代易发散的难题，在方程中设计控制系数边界限制与状态非负截断，借助 Sigmoid 的饱和特性将区间映射到0-1之间；对权重和弹性系数引入 $\pm5\%$ 至 $\pm10\%$ 的微小扰动进行灵敏度分析，严谨验证了长程数值解的局部渐近稳定性。
+    \item \textbf{模块化泛化与跨场景迁移验证：} 保持底层评估与演化骨架不变，通过替换特征指标迁移至吴哥窟和塔吉克斯坦的旅游城市，实现模型向文化遗产与内陆生态场景的无缝迁移，验证了系统的通用决策价值。
 \end{itemize}
 
-\textbf{美国大学生数学建模竞赛(MCM)} \hfill 2025.01 \
+\textbf{中国大学生数学建模竞赛 }\hfill 组长 \hfill 2025.09 \\
 \vspace{-6pt}
 \begin{itemize}
-\item 构建多指标评价体系(财政、环境、社会满意度、游客承载)，基于层次分析法(AHP)进行权重建模
-\item 对历史20年数据进行非线性拟合(多项式 + 三角基函数)，评估模型拟合优度($R^2 > 0.85$)
-\item 构建可迁移的城市评估框架，在不同数据分布下验证模型稳定性
-\item 通过敏感性分析评估关键参数扰动对结果的影响，增强模型鲁棒性
+\item \textbf{多维非线性依赖建模：} 针对孕期 NIPT 重复测量面板数据，通过 Box-Cox 变换修正 Y 染色体浓度偏态分布；构建\textbf{多项式混合效应模型 }，成功隔离个体异质性并提取 BMI 与孕周的高阶非线性特征。
+\item \textbf{双层运筹优化框架：} 结合临床延误与失准风险构建多维非线性期望损失函数，设计\textbf{双层优化算法}。外层网格搜索离散分组数 $K$，内层运用\textbf{两步迭代法}交替求解 BMI 边界与最佳时点，并引入分位数与均匀分布等多策略初始化，有效突破非凸解空间的局部最优瓶颈，推导出最优 3 分组策略。
+\item \textbf{不平衡数据分类与阈值寻优：} 面对女胎异常样本极度稀疏的业务痛点，采用 \textbf{SMOTE 算法} 进行样本空间平衡化，利用 \textbf{LightGBM / XGBoost} 构建集成决策树分类器；深入反思默认阈值退化问题，在保障医疗级零漏诊（Recall = 1.0）的硬性约束下进行决策阈值精细化寻优（或提炼为 $F_\beta$-score 软性折中优化），实现验证集 $F_1$ 分数全面跃升。
 \end{itemize}
 
-\textbf{中国大学生数学建模竞赛(组长)} \hfill 2025.09 \
+\textbf{AI Hackathon Tour}\hfill 项目负责人 \hfill 2026.01 -- 2026.03 \
 \vspace{-6pt}
 \begin{itemize}
-\item 对医学数据(BMI、孕期指标、Y染色体浓度)进行EDA与可视化分析，识别非线性相关关系
-\item 构建混合效应模型刻画个体差异，并结合两阶段迭代优化算法进行分组优化
-\item 使用K-means对多维特征(身高、体重、年龄)进行聚类，分析不同群体的达标时间分布
-\item 基于统计结果提出区间优化策略，提升决策解释性
+\item 设计多Agent系统架构(任务拆解 / 对话管理 / 生成控制)，实现自然语言驱动的音乐生成流程。
+\item 基于多头CRNN + DDSP模型进行音频建模，将连续音频信号映射为MIDI序列，实现踏板泛音分离与噪声抑制。
+\item 使用条件Transformer Encoder建模演奏风格分布，在输出层设计多头解耦预测结构(音高/力度/节奏)，实现风格迁移。
+\item 构建端到端Pipeline(音频输入 → 特征提取 → 序列建模 → 可视化渲染)，完成系统级集成。
+\item 在可视化层使用pygame实现实时粒子渲染，将MIDI事件映射为动态瀑布流效果。
 \end{itemize}
-
-\section*{竞赛与荣誉}
-\vspace{-6pt}
-\begin{itemize}
-\item 第十七届全国大学生数学竞赛(非数A组)二等奖(2025)
-\item 美国大学生数学建模竞赛(MCM)Meritorious Winner(前10%)
-\item 中国大学生数学建模竞赛上海赛区二等奖(2025)
-\item 本科生奖学金三等奖(2023-2024)，复旦大学优秀社团学生(2024)
-\end{itemize}
-
 
 \section*{实习经历}
 
-\textbf{太平人寿 精算实习生} \hfill 2025.01 \
+\textbf{太平人寿保险有限公司}\hfill 精算部实习生 \hfill 2025.01 \\
 \vspace{-6pt}
 \begin{itemize}
-\item 使用R进行保险数据建模与风险分析
-\item 参与定价模型分析与风险评估报告撰写
+\item 负责保险产品条款与精算报告的撰写与优化，系统梳理精算假设、责任准备金计算逻辑与风险披露要求，提升文档的专业性与合规性。
+\item 应用数据结构与概率论、统计推断等专业知识，参与保险大数据的初步处理与分析，辅助构建风险评估模型，支持定价模型的验证工作。
+\item 深入了解寿险精算实务流程，熟悉精算软件使用与行业监管要求，为后续数据科学与量化分析工作奠定行业基础。
 \end{itemize}
 
-\textbf{毕马威(KPMG) 数据分析实习生} \hfill 2025.06 -- 2025.07 \
+\textbf{毕马威企业咨询（中国）有限公司} \hfill 数据管理实习生(CDO)\hfill 2025.06 -- 2025.07 \\
 \vspace{-6pt}
 \begin{itemize}
-\item 使用Python与MySQL处理数万级企业数据，完成清洗、匹配与异常修复
-\item 构建企业关系映射，提高数据一致性与完整性
-\item 参与数据安全与商业分析报告撰写
+\item 负责数万级企业数据的清洗、匹配与异常修复工作，利用 Python 与 MySQL 构建企业关系映射，通过天眼查等外部数据源完成公司信息查询与关联网络完善，提升数据一致性与完整性。
+\item 开展数据合规相关法律法规研究，参与项目投标材料准备与陪标流程，辅助完成数据治理方案的设计与商业尽调支持。
+\item 构建企业关联视图与数据质量监控机制，为后续商业分析报告提供高质量数据基础，积累了大规模数据治理与合规实践经验。
 \end{itemize}
 
-\textbf{私募基金量化分析实习} \hfill 2026.01 -- 2026.02 \
+\textbf{上海念觉私募管理有限公司}\hfill 渠道部实习生 \hfill 2026.01 -- 2026.02 \\
 \vspace{-6pt}
 \begin{itemize}
-\item 基于Python/R进行交易数据分析与模式挖掘
-\item 应用数值优化与线性代数方法分析交易行为
+\item 基于 Python 与 R 对交易数据进行清洗、探索性分析与模式挖掘，运用统计方法与可视化技术发现潜在交易规律。
+\item 跟随投研团队参与量化策略的观察与辅助分析，学习因子构建、市场微观结构、风险控制框架及数值优化方法在交易行为分析中的应用。
+\item 运用线性代数与优化技术辅助处理高频交易数据，为策略参数优化与回测提供数据支持，快速掌握量化研究的基本方法论与实务流程。
 \end{itemize}
 
 \section*{竞赛与荣誉}
 \vspace{-6pt}
 \begin{itemize}
-\item 全国大学生数学竞赛二等奖(2025)
-\item 美国大学生数学建模竞赛(MCM)Meritorious Winner(前10%)
-\item 中国大学生数学建模竞赛二等奖(上海赛区)
+\item 2025年全国大学生数学竞赛二等奖
+\item 美国大学生数学建模竞赛(MCM)Meritorious Winner(前10\%)
+\item 中国大学生数学建模竞赛上海赛区二等奖
 \item 本科生奖学金三等奖(2023-2024)
 \end{itemize}
 

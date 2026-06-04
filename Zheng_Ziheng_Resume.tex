@@ -1,0 +1,107 @@
+% !TeX program = xelatex
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{fontspec}
+
+\setmainfont{Times New Roman}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=*}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Zheng Ziheng}} \\
+\vspace{4pt}
+Shanghai, China \quad | \quad (+86) 186-21029319 \quad | \quad
+\href{mailto:23307110079@m.fudan.edu.cn}{23307110079@m.fudan.edu.cn}\\
+\href{https://github.com/zzh-041215}{GitHub: zzh-041215}
+\end{center}
+
+\vspace{-6pt}
+
+\section*{Education}
+\textbf{Fudan University} \hfill Data Science and Big Data Technology (B.Sc.) \hfill 2023.09 -- 2027.07 \hfill GPA: 3.77/4.00 \\
+\vspace{-6pt}
+\begin{itemize}
+\item \textbf{Core Courses:} Statistical Machine Learning, Deep Learning, Database Systems, Stochastic Processes, Statistical Computing, Data Structures
+\item \textbf{Tech Stack:} Python (NumPy, Pandas, Scikit-learn, PyTorch), SQL, R, C, \LaTeX
+\item Project portfolio available at \href{https://github.com/zzh-041215}{https://github.com/zzh-041215}.
+\end{itemize}
+
+\section*{Projects}
+
+\textbf{Mathematical Contest in Modeling (MCM)}\hfill Member \hfill 2025.02 \\
+\vspace{-6pt}
+\begin{itemize}
+    \item \textbf{Dynamic State-Space Modeling \& Multi-Dimensional Fusion:} Built a sustainability assessment framework spanning 4 dimensions (economic, social, infrastructure, etc.); fitted multivariate nonlinear demand functions from historical data; achieved seamless value fusion of heterogeneous multi-source indicators via AHP and 0-1 normalization.
+    \item \textbf{Long-Horizon Temporal Evolution \& Feedback Simulation:} Established \textbf{discrete dynamic system state equations} with time-step structure, dynamically reallocating annual tourism surplus to next-year infrastructure and environmental budgets via control coefficients; designed a discrete combination of 4 core policy multipliers, exhaustively simulating 81 scenarios via grid search to identify the Pareto-optimal policy path maximizing the 10-year composite score.
+    \item \textbf{Numerical Robustness Verification:} Addressed divergence risks in multi-round iteration by designing control-coefficient bounds and non-negativity truncation; leveraged Sigmoid monotonic mapping to constrain indicators to [0,1]; conducted sensitivity analysis with $\pm5\%$ to $\pm10\%$ perturbations on weights and elasticity coefficients, rigorously verifying local asymptotic stability of long-horizon numerical solutions.
+    \item \textbf{Modular Generalization \& Cross-Scenario Transfer:} Kept the underlying evaluation and evolution framework intact; transferred the model to Angkor Wat and Tajikistan tourist cities by swapping feature indicators, validating seamless migration to cultural heritage and inland ecological scenarios and demonstrating the system's universal decision-making value.
+\end{itemize}
+
+\textbf{China Undergraduate Mathematical Contest in Modeling (CUMCM)}\hfill Team Leader \hfill 2025.09 \\
+\vspace{-6pt}
+\begin{itemize}
+\item \textbf{Multi-Dimensional Nonlinear Dependency Modeling:} Applied Box-Cox transformation to correct skewed distribution of Y-chromosome concentration in prenatal NIPT repeated-measures panel data; constructed a \textbf{polynomial mixed-effects model} to successfully isolate individual heterogeneity and extract high-order nonlinear features of BMI and gestational age.
+\item \textbf{Bi-Level Operations Research Optimization Framework:} Formulated a multi-dimensional nonlinear expected loss function incorporating clinical delay and misdetection risks; designed a \textbf{bi-level optimization algorithm} with outer-layer grid search over discrete group count $K$ and inner-layer \textbf{two-step iterative method} alternating between BMI boundaries and optimal time points; employed multi-strategy initialization (quantile- and uniform-distribution-based) to escape local optima in non-convex solution spaces, deriving the optimal 3-group strategy.
+\item \textbf{Imbalanced Data Classification \& Threshold Optimization:} Addressed extreme scarcity of female fetal anomaly samples via \textbf{SMOTE} oversampling; built ensemble decision-tree classifiers using \textbf{LightGBM / XGBoost}; reframed default-threshold degradation as an $F_\beta$-score soft-tradeoff optimization---reflecting that missed diagnoses outweigh false positives in clinical settings---to select the most appropriate threshold $\theta$.
+\end{itemize}
+
+\textbf{AI Hackathon Tour}\hfill Project Lead \hfill 2026.01 -- 2026.03 \\
+\vspace{-6pt}
+\begin{itemize}
+\item Designed a multi-agent system architecture (task decomposition / dialogue management / generation control) to realize a natural-language-driven music generation pipeline.
+\item Performed audio modeling with a multi-head CRNN + DDSP model, mapping continuous audio signals to MIDI sequences with pedal resonance separation and noise suppression.
+\item Modeled performance-style distributions using a conditional Transformer Encoder; designed a multi-head decoupled prediction structure (pitch / velocity / rhythm) at the output layer to achieve style transfer.
+\item Built an end-to-end pipeline (audio input $\rightarrow$ feature extraction $\rightarrow$ sequence modeling $\rightarrow$ visualization rendering), completing full system integration.
+\item Implemented real-time particle rendering in the visualization layer using pygame, mapping MIDI events to a dynamic waterfall effect.
+\end{itemize}
+
+\section*{Internship Experience}
+
+\textbf{China Taiping Life Insurance Co., Ltd.}\hfill Actuarial Department Intern \hfill 2025.01 \\
+\vspace{-6pt}
+\begin{itemize}
+\item Drafted and refined insurance product clauses and actuarial reports; systematically organized actuarial assumptions, policy reserve calculation logic, and risk disclosure requirements to enhance documentation professionalism and regulatory compliance.
+\item Applied expertise in data structures, probability theory, and statistical inference to assist in preliminary processing and analysis of large-scale insurance data, supporting risk assessment model construction and pricing model validation.
+\item Gained in-depth understanding of life insurance actuarial workflows; became proficient in actuarial software and industry regulatory requirements, laying a foundation for subsequent data science and quantitative analysis work.
+\end{itemize}
+
+\textbf{KPMG Advisory (China) Co., Ltd.} \hfill Data Management Intern (CDO) \hfill 2025.06 -- 2025.07 \\
+\vspace{-6pt}
+\begin{itemize}
+\item Responsible for cleansing, matching, and anomaly repair of tens of thousands of enterprise records; built corporate relationship mappings using Python and MySQL; completed company information queries and association network enrichment via external data sources such as Tianyancha, improving data consistency and integrity.
+\item Conducted research on data compliance laws and regulations; participated in project bid preparation and tendering support; assisted in designing data governance solutions and supporting commercial due diligence.
+\item Constructed corporate association views and data quality monitoring mechanisms, providing a high-quality data foundation for downstream business analysis reports; accumulated extensive experience in large-scale data governance and compliance practices.
+\end{itemize}
+
+\textbf{Shanghai Nianjue Private Equity Management Co., Ltd.}\hfill Channel Department Intern \hfill 2026.01 -- 2026.02 \\
+\vspace{-6pt}
+\begin{itemize}
+\item Authored weekly reports on quantitative products; performed data cleansing, exploratory data analysis, and visualization on historical trading data using Python and R to distill key trading features and market patterns, providing data support for product marketing materials.
+\item Leveraged a data science background to actively shadow the investment research team in observing and assisting quantitative strategy analysis; studied and practiced factor construction, market microstructure analysis, risk control frameworks, and numerical optimization methods applied to trading behavior modeling.
+\item Applied linear algebra, statistical modeling, and optimization techniques to assist in processing high-frequency trading data and supporting strategy parameter optimization and backtesting; quickly mastered the fundamental methodology of quantitative research and private equity workflows.
+\end{itemize}
+
+\section*{Awards \& Honors}
+\vspace{-6pt}
+\begin{itemize}
+\item Second Prize, 2025 National College Students Mathematics Competition
+\item Meritorious Winner (Top 10\%), Mathematical Contest in Modeling (MCM), 2025
+\item Second Prize (Shanghai Division), China Undergraduate Mathematical Contest in Modeling (CUMCM), 2025
+\item Third-Class Undergraduate Scholarship, Fudan University (2023--2024)
+\end{itemize}
+
+\section*{Additional}
+\vspace{-6pt}
+\begin{itemize}
+\item Vice President, Fudan University Piano Association; experienced in team organization and project management.
+\item Class Publicity Officer, responsible for content creation and layout for the class official WeChat account.
+\end{itemize}
+
+\end{document}

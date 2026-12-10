@@ -11,6 +11,7 @@
 \setmainfont{Times New Roman}
 
 \titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{6pt}
 \setlist[itemize]{noitemsep, topsep=2pt, leftmargin=*}
 
 \begin{document}
@@ -26,88 +27,53 @@
 \vspace{-6pt}
 
 \section*{教育背景}
-\textbf{复旦大学} \hfill 数据科学与大数据技术(本科) \hfill 2023.09 -- 2027.07 \hfill GPA: 3.78/4.00 \\
-\vspace{-6pt}
+\textbf{复旦大学} \hfill 数据科学与大数据技术(本科) \hfill 2023.09 -- 2027.07 \hfill GPA: 3.78/4.00\par
 \begin{itemize}
-\item 核心课程：统计机器学习、深度学习、数据库系统、随机过程、统计计算、数据结构
-\item 技术栈：Python(NumPy, Pandas, Scikit-learn, PyTorch)、SQL、R、C、LaTeX
-\item 项目经历可以在https://github.com/zzh-041215 中查看。
+\item 熟练掌握统计机器学习、深度学习、随机过程、数据结构等课程；拥有证券投资基金基础知识资格证
+\item 技术栈：Python(NumPy, Pandas, Scikit-learn, PyTorch)、SQL、C
 \end{itemize}
 
 \section*{项目经历}
 
-\textbf{美国大学生数学建模竞赛 (MCM)}\hfill 组员 \hfill 2025.02\par
+\textbf{念空物理大模型课题}\hfill 项目负责人 \hfill 2026.10 -- 2026.11\par
 \begin{itemize}
-    \item \textbf{可持续性评估：} 用历史数据拟合非线性需求，结合 AHP 与 0--1 归一化构建四维旅游可持续性评分。
-    \item \textbf{政策仿真：} 建立离散动态模型，将当年旅游盈余分配给下一年的基建与环保预算。网格搜索比较 81 种政策组合，选出 10 年综合得分最高的方案。
-    \item \textbf{稳健性与迁移：} 对权重和弹性系数施加 $\pm5\%$ 至 $\pm10\%$ 的扰动，检验仿真结果的敏感性，并将模型迁移至吴哥窟和塔吉克斯坦的旅游场景。
+\item \textbf{拓扑材料生成智能体}：基于 Qwen3.8-27B 构建多轮 CoT 搜索，结合 CHGNet 物理评分与 XBERT 拓扑预测迭代候选结构。交付 \textbf{1,000 条} Pymatgen 标准 JSON 结构，样本内独立 SUN 达 \textbf{23.6\%}，远超基线要求的5\%，
+成功构建出能够独立调用工具、思考并预测全新稳定拓扑结构
+
+\item \textbf{监督微调（SFT）}：用 MS-Swift 和 NF4 QLoRA，使模型按元素计数生成晶格、元素序列和分数坐标。在固定组成对照中，结构基本有效率由基座的 \textbf{5.6\%} 提高到 \textbf{70.6\%}。
+
+\item \textbf{GRPO 奖励与策略更新}：从 SFT 检查点出发，每个任务采样 4 个候选，以凸包能量、稳定性和新颖性构造奖励，对无效、未收敛或重复候选施加惩罚或折扣，按组内相对优势完成 \textbf{14 次} LoRA 策略更新。
 \end{itemize}
 
-\textbf{中国大学生数学建模竞赛} \hfill 组长 \hfill 2025.09\par
+\textbf{大学生数学建模竞赛}\hfill 编程手/队长 \hfill 2025.01-2025.09\par
 \begin{itemize}
-\item \textbf{混合效应建模：} 对 NIPT 数据中的 Y 染色体浓度做 Box-Cox 变换，用多项式混合效应模型刻画其与 BMI、孕周的非线性关系，并控制个体差异。
-\item \textbf{检测时点优化：} 综合临床延误与失准风险建立双层优化，外层搜索分组数，内层交替优化 BMI 分界与检测时点，得到最优的 3 组方案。
-\item \textbf{异常分类：} 用 SMOTE 处理女胎异常样本稀少的问题，训练 LightGBM / XGBoost 分类器，并以侧重召回率的 $F_\beta$ 指标选取判定阈值。
-\end{itemize}
-
-\textbf{AI Hackathon Tour}\hfill 项目负责人 \hfill 2026.01 -- 2026.03\par
-\begin{itemize}
-\item \textbf{多 Agent 架构：} 整合任务拆解、对话管理和生成控制，实现自然语言驱动的音乐生成。
-\item \textbf{音频转写：} 用多头 CRNN + DDSP 将连续音频映射为 MIDI 序列，实现踏板泛音分离与噪声抑制。
-\item \textbf{风格迁移：} 用条件 Transformer Encoder 建模演奏风格分布，通过多头输出分别预测音高、力度和节奏。
-\item \textbf{系统集成：} 打通从音频输入、特征提取、序列建模到可视化渲染的端到端流程。
-\end{itemize}
-
-\textbf{基于科学大模型的拓扑晶体结构预测与生成}\hfill 项目负责人 \hfill 2026.10 -- 2026.11\par
-\begin{itemize}
-\item \textbf{智能体搭建：} 基于 Qwen3.8-27B 构建拓扑材料生成智能体，将输出转为 Pymatgen 标准结构，方便开源模型读取数据与后训练。
-\item \textbf{监督微调：} 用 NF4量化冻结基座权重；仅训练新增的 LoRA 适配器，在 4167 条晶体样本上完成 521 步 SFT，以原有的晶格、元素和分位坐标作为适配器，使模型按元素计数生成晶体结构。
-\item \textbf{RL 奖励设计：} 对于模型经过SFT后训练之后的结果做强化学习设立奖惩：无效或复制父代记 $-0.50$，未收敛记 $-0.25$，按凸包能量、稳定性与新颖性分项奖励成功生成的样本，奖励值设置在$0.25-0.5$间。
-\item \textbf{GRPO 后训练：} 从 SFT 权重出发，每个任务采样 4 个晶体候选，按组内相对优势完成 14 次 LoRA 策略更新。
-\item \textbf{多轮 CoT 搜索：} 用 Qwen 思维链先核对约束再生成结构，回填物理与拓扑反馈迭代。配合SFT和RL后训练微调后的模型，最终生成的1000条晶体，其样本内独立 SUN 评分达 23.6\%。
+    \item \textbf{在美国大学生数学建模竞赛（MCM）担任编程手}。针对朱诺市可持续发展问题，
+    提出AHP归一化旅行可持续化评分完成历史拟合；同时采取\textbf{离散动态模型}，模拟政策组合至下一年的基建和环保，得出帕累托最优解。
+    最终我们提出的方案获得\textbf{Meritorious Winner(前10\%)}
+    \item \textbf{在全国大学生数学建模竞赛中担任队长与建模手}。面对孕妇染色体浓度异常的检验问题，我们首先采用\textbf{混合效应建模}
+    考虑样本内的相关性，随后建立\textbf{双层优化模型}分别优化检测时点与最佳BMI，最后使用\textbf{LightGBM/XGBoost}完成异常样本分类，$f_{beta}=0.83$相较于基线提升1.5倍。
+    最终小组获得了\textbf{上海赛区二等奖}。
 \end{itemize}
 
 \section*{实习经历}
 
-\textbf{毕马威企业咨询（中国）有限公司} \hfill 数据管理实习生(CDO)\hfill 2025.06 -- 2025.07 \\
-\vspace{-6pt}
+\textbf{上海摩元私募管理有限公司}\hfill 量化策略实习生 \hfill 2026.10 -- 2027.01\par
 \begin{itemize}
-\item 用 Python 与 MySQL 清洗、匹配和修复数万级企业数据，建立企业关联视图并监控数据质量。
-\item 研究数据合规法规，协助准备投标材料与数据治理方案，支持商业尽调。
+\item \textbf{市场研究}：分析近五年代表性科技股的收益、波动及历史回撤（部分样本最大回撤超过65\%），结合财报与资金流向研究收益分化，并开展沪深300、中证500、中证1000及微盘股的风格风险比较。
+\item \textbf{策略研究}： 参与微盘策略资金配置研究，以实盘组合为基准，考虑成交约束与交易成本，设计资金权重调整的回测方案，以净收益、最大回撤及换手率作为评估指标。
 \end{itemize}
 
-\textbf{上海念觉私募管理有限公司}\hfill 渠道部实习生 \hfill 2026.01 -- 2026.02 \\
-\vspace{-6pt}
+\textbf{上海念觉私募管理有限公司}\hfill 渠道部实习生 \hfill 2026.01 -- 2026.02\par
 \begin{itemize}
-\item 在渠道部负责量化产品周报撰写，基于 Python 与 R 对历史交易数据进行清洗、探索性数据分析与可视化，提炼关键交易特征与市场规律，为产品营销材料提供数据支持。
-\item 借助数据科学背景，主动跟随投研团队参与量化策略的观察与辅助分析，学习并实践因子构建、市场微观结构分析、风险控制框架及数值优化方法在交易行为建模中的应用。
-\item 运用线性代数、统计建模与优化技术，辅助处理高频交易数据并支持策略参数优化与回测工作，快速掌握量化研究的基本方法论与私募实务流程。
+\item 基于 Python、R 进行历史交易数据清洗、统计分析及可视化，参与量化产品周报撰写。
+
+\item 跟随投研团队参与策略辅助分析，了解因子构建、市场微观结构及量化策略回测流程
 \end{itemize}
 
-\textbf{上海摩元私募管理有限公司}\hfill 量化策略实习生 \hfill 2026.10 -- 2027.01 \\
-\vspace{-6pt}
+\section*{其他荣誉与成绩}
 \begin{itemize}
-\item 协助负责投资者教育工作，围绕投资基础知识与风险提示整理资料准备讲解课程，梳理面向A股/期货等投资者的讲解要点。
-\item 选取了金融行业十余支代表性股票，从万得投资当中读取了近5年来所有交易日的持仓、波动、涨跌等基本数据情况，并通过分析收益、走势、回撤等基本信息，结合宏观政策与市场情绪，拟合历史数据基本走向。
-\item 在总管理资产规模20亿的私募公司中接手微盘策略模拟，拟以现有实盘组合为基准，回测上调和下调微盘策略资金占比的情形，纳入成交限制与交易成本，比较组合净收益、最大回撤和换手率的变化。
-\end{itemize}
-
-\section*{竞赛与荣誉}
-\vspace{-6pt}
-\begin{itemize}
-\item 2025年全国大学生数学竞赛二等奖
-\item 美国大学生数学建模竞赛(MCM)Meritorious Winner(前10\%)
-\item 中国大学生数学建模竞赛上海赛区二等奖
-\item 证券投资基金基础知识资格证
-\item 英语六级(595分)；托福96分
-\end{itemize}
-
-\section*{其他}
-\vspace{-6pt}
-\begin{itemize}
-\item 复旦大学钢琴协会副会长，具备团队组织与项目管理经验。
-\item 班级宣传委员，负责完成公众号排版撰写等工作。
-\item 热爱摄影、钢琴、网球、乒乓球、羽毛球等运动
+\item 第十七届全国大学生数学竞赛（非数学A组）上海赛区二等奖；英语六级595分
+\item 复旦大学钢琴协会副会长
 \end{itemize}
 
 \end{document}

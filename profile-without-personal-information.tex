@@ -1,0 +1,80 @@
+
+% !TeX program = xelatex
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=0.75in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{ctex}
+\usepackage{fontspec}
+
+\setmainfont{Times New Roman}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{6pt}
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=*}
+
+\begin{document}
+
+% \begin{center}
+% {\LARGE \textbf{郑子恒}} \\
+% \vspace{4pt}
+% 上海，中国 \hspace{.75em}| \hspace{.75em}(+86) 186-21029319 \hspace{.75em}| \hspace{.75em}%
+% \href{mailto:23307110079@m.fudan.edu.cn}{23307110079@m.fudan.edu.cn}\\
+% \href{https://github.com/zzh-041215}{GitHub: zzh-041215}
+% \end{center}
+
+\vspace{-6pt}
+
+\section*{教育背景}
+\textbf{复旦大学} \hfill 数据科学与大数据技术(本科) \hfill 2023.09 -- 2027.07 \hfill GPA: 3.78/4.00\par
+\begin{itemize}
+\item 熟练掌握统计机器学习、深度学习、随机过程、数据结构等课程；拥有证券投资基金基础知识资格证
+\item 技术栈：Python(NumPy, Pandas, Scikit-learn, PyTorch)、SQL、C
+\end{itemize}
+
+\section*{项目经历}
+
+\textbf{念空物理大模型课题}\hfill 项目负责人 \hfill 2026.10 -- 2026.11\par
+\begin{itemize}
+\item \textbf{拓扑材料生成智能体}：基于 Qwen3.8-27B 构建多轮 CoT 搜索，结合 CHGNet 物理评分与 XBERT 拓扑预测迭代候选结构。交付 \textbf{1,000 条} Pymatgen 标准 JSON 结构，样本内独立 SUN 达 \textbf{23.6\%}，远超基线要求的5\%，
+成功构建出能够独立调用工具、思考并预测全新稳定拓扑结构
+
+\item \textbf{监督微调（SFT）}：用 MS-Swift 和 NF4 QLoRA，使模型按元素计数生成晶格、元素序列和分数坐标。在固定组成对照中，结构基本有效率由基座的 \textbf{5.6\%} 提高到 \textbf{70.6\%}。
+
+\item \textbf{GRPO 奖励与策略更新}：从 SFT 检查点出发，每个任务采样 4 个候选，以凸包能量、稳定性和新颖性构造奖励，对无效、未收敛或重复候选施加惩罚或折扣，按组内相对优势完成 \textbf{14 次} LoRA 策略更新。
+\end{itemize}
+
+\textbf{大学生数学建模竞赛}\hfill 编程手/队长 \hfill 2025.01-2025.09\par
+\begin{itemize}
+    \item \textbf{在美国大学生数学建模竞赛（MCM）担任编程手}。针对朱诺市可持续发展问题，
+    提出AHP归一化旅行可持续化评分完成历史拟合；同时采取\textbf{离散动态模型}，模拟政策组合至下一年的基建和环保，得出帕累托最优解。
+    最终我们提出的方案获得\textbf{Meritorious Winner(前10\%)}
+    \item \textbf{在全国大学生数学建模竞赛中担任队长与建模手}。面对孕妇染色体浓度异常的检验问题，我们首先采用\textbf{混合效应建模}
+    考虑样本内的相关性，随后建立\textbf{双层优化模型}分别优化检测时点与最佳BMI，最后使用\textbf{LightGBM/XGBoost}完成异常样本分类，$f_{beta}=0.83$相较于基线提升1.5倍。
+    最终小组获得了\textbf{上海赛区二等奖}。
+\end{itemize}
+
+\section*{实习经历}
+
+\textbf{上海摩元私募管理有限公司}\hfill 量化策略实习生 \hfill 2026.10 -- 2027.01\par
+\begin{itemize}
+\item \textbf{市场研究}：分析近五年代表性科技股的收益、波动及历史回撤（部分样本最大回撤超过65\%），结合财报与资金流向研究收益分化，并开展沪深300、中证500、中证1000及微盘股的风格风险比较。
+\item \textbf{策略研究}： 参与微盘策略资金配置研究，以实盘组合为基准，考虑成交约束与交易成本，设计资金权重调整的回测方案，以净收益、最大回撤及换手率作为评估指标。
+\end{itemize}
+
+\textbf{上海念觉私募管理有限公司}\hfill 渠道部实习生 \hfill 2026.01 -- 2026.02\par
+\begin{itemize}
+\item 基于 Python、R 进行历史交易数据清洗、统计分析及可视化，参与量化产品周报撰写。
+
+\item 跟随投研团队参与策略辅助分析，了解因子构建、市场微观结构及量化策略回测流程
+\end{itemize}
+
+\section*{其他荣誉与成绩}
+\begin{itemize}
+\item 第十七届全国大学生数学竞赛（非数学A组）上海赛区二等奖；英语六级595分
+\item 复旦大学钢琴协会副会长
+\end{itemize}
+
+\end{document}
